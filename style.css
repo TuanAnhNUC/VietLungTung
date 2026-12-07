@@ -32,14 +32,14 @@ p {
     font-size: 18px;
 }
 
-button {
+/* button {
     background-color: #7c3aed;
     color: white;
     padding: 12px 24px;
     border: none;
     border-radius: 20px;
     cursor: pointer;
-}
+} */
 
 .intro-card {
     background-color: white;
@@ -160,4 +160,17 @@ button {
 
 .test-story {
     text-align: center;
+}
+
+#start-writing {
+    background-color: #7c3aed;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+#start-writing:hover {
+    background-color: #5413bd;
 }
