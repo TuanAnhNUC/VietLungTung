@@ -51,6 +51,10 @@ button {
     text-align: center;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
     line-height: 1;
+    transition: transform 0.2s;
+}
+.intro-card:hover {
+    transform: scale(1.04);
 }
 
 .navbar {
@@ -152,4 +156,8 @@ button {
         flex: 1 1 100%;
         max-width: 320;
     }
+}
+
+.test-story {
+    text-align: center;
 }
