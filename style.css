@@ -1,0 +1,155 @@
+body {
+    background-color: #f5f1eb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #292524;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    width: 100%;
+}
+
+main {
+    text-align: center;
+    margin: 50px auto;
+    width: 80%;
+}
+
+h2 {
+    color: #292524;
+    font-size: 32px;
+}
+
+p {
+    color: #57534e;
+    font-size: 18px;
+}
+
+button {
+    background-color: #7c3aed;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.intro-card {
+    background-color: white;
+    width: 70%;
+    border-radius: 12px;
+    border: 1px solid #d6d3d1;
+    padding: 30px;
+    margin: 0 auto;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    line-height: 1;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #4e1511;
+    color: white;
+    min-height: 80px;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.menu a:hover {
+    color: green;
+}
+
+.discovery-bar {
+    display: flex;
+    justify-content: start;
+    flex-direction: row;
+    gap: 1px;
+}
+
+.discovery-bar a {
+    display: block;
+    border-radius: 10px;
+    padding: 10px;
+    color:  #b45353;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.discovery-bar a:hover {
+    color: #7c3aed;
+}
+
+.featured-stories {
+    padding: 30px;
+}
+
+.featured-stories h1 {
+    margin-bottom: 25px;
+}
+
+.featured-stories-layout {
+    display:  flex;
+    gap: 20px;
+}
+
+.story-card {
+    flex: 1;
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid #57534e;
+    box-shadow: 0 12px 20px rgb(75, 73, 73);
+    transition: transform 0.2s, box-shadow 0.2s;
+    max-width: 260px;
+}
+
+.story-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 24px rgb(0, 0, 0, 0.18);
+}
+
+.story-card img {
+    height: 260px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    .featured-stories-layout {
+        flex-wrap: wrap;
+    }
+    .story-card {
+        flex: 1 1 calc(50% - 20px);
+    }
+}
+
+@media (max-width: 480px) {
+    .featured-stories-layout {
+        flex-direction: column;
+        align-items: center;
+    }
+    .story-card {
+        flex: 1 1 100%;
+        max-width: 320;
+    }
+}
