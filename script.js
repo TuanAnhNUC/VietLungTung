@@ -26,6 +26,7 @@ readMoreButton.addEventListener("click", function() {
 const resultButton = document.querySelector("#result");
 const storyNameInput = document.querySelector("#story-name");
 const authorInput = document.querySelector("#author");
+const resultContainer = document.querySelector("#result-container");
 
 resultButton.addEventListener("click", function() {
     if (storyNameInput.value.trim() === "" || authorInput.value.trim() === "") {
@@ -33,5 +34,6 @@ resultButton.addEventListener("click", function() {
     } else {
         console.log("Tên truyện: " + storyNameInput.value.trim());
         console.log("Tác giả: " + authorInput.value.trim());
+        resultContainer.textContent = "Thành công! \n" + "Tên truyện: " + storyNameInput.value.trim() + "\n" + "Tác giả: " + authorInput.value.trim();
     }
 });

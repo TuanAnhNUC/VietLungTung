@@ -24,7 +24,17 @@ main {
 
 #story-name-input {
     text-align: center;
-    gap: 10px;
+}
+#story-name-input input {
+    font-size: auto;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    
+}
+
+#result-container {
+    white-space: pre-line;
 }
 
 h2 {
