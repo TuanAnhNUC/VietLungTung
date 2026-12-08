@@ -23,3 +23,15 @@ readMoreButton.addEventListener("click", function() {
     }
 })
 
+const resultButton = document.querySelector("#result");
+const storyNameInput = document.querySelector("#story-name");
+const authorInput = document.querySelector("#author");
+
+resultButton.addEventListener("click", function() {
+    if (storyNameInput.value.trim() === "" || authorInput.value.trim() === "") {
+        alert("Vui lòng điền đầy đủ tên truyện và tác giả trước khi xác nhận.");
+    } else {
+        console.log("Tên truyện: " + storyNameInput.value.trim());
+        console.log("Tác giả: " + authorInput.value.trim());
+    }
+});

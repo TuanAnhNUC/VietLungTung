@@ -7,67 +7,89 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav class="navbar">
-        <h1>Viết lung tung</h1>
+    <header class="navbar">
+        <div id="logo">
+            <h1>Viết lung tung</h1>
+            <p>Viết gì thì viết</p>
+        </div>
         <div class="menu">
             <a href="g">Trang chủ</a>
             <a href="g">Khám phá</a>
             <a href="g">Đăng nhập</a>
         </div>
-    </nav>
-    <nav class="discovery-bar">
-        <a href="g">Tiểu thuyết</a>
-        <a href="g">Truyện ngắn</a>
-        <a href="g">Khoa học viễn tưởng</a>
-    </nav>
-    <header>
-        <h1>Viết lung tung</h1>
-        <p id="description">Hãy viết theo cách của bạn</p>
     </header>
-    <main>
-        <h2>Khám phá những câu chuyện</h2>
-
-        <p>Đọc, viết và cùng nhau viết</p>
-
-        <button id="start-writing">Bắt đầu viết</button>
-    </main>
-    <div class="intro-card">
-        <h2>Đừng chỉ dùng bàn phím như là một công cụ tìm kiếm</h2>
-        <p>Hãy để nó làm một cây bút, có thể tạo nên tác phẩm của riêng bạn, hoặc chung tay
-            viết nên một tác phẩm tuyệt vời.
-        </p>
-    </div>
-
-    <nav class="featured-stories">
-        <h1>Truyện nổi bật</h1>
-
-        <div class="featured-stories-layout">
-            <div class="story-card">
-                <img src="images/s1.jpg" alt="Bìa truyện">
-                <h3>Đây là tên truyện</h3>
-                <p>Tác giả</p>
-            </div>
-            <div class="story-card">
-                <img src="images/s1.jpg" alt="Bìa truyện">
-                <h3>Đây là tên truyện</h3>
-                <p>Tác giả</p>
-            </div>
-            <div class="story-card">
-                <img src="images/s1.jpg" alt="Bìa truyện">
-                <h3>Đây là tên truyện</h3>
-                <p>Tác giả</p>
-            </div>
-                <div class="story-card">
-                <img src="images/s1.jpg" alt="Bìa truyện">
-                <h3>Đây là tên truyện</h3>
-                <p>Tác giả</p>
-            </div>
+    <div class="layout">
+        <!-- Thanh menu bên -->
+        <aside id="sidebar">
+            <a href="g">Trang chủ</a>
+            <a href="g">Khám phá</a>
+            <a href="g">Thể loại</a>
+            <a href="g">Tác phẩm của bạn</a>
+        </aside>
+        <div class="page-content">
+            <nav class="discovery-bar">
+                <a href="g">Tiểu thuyết</a>
+                <a href="g">Truyện ngắn</a>
+                <a href="g">Khoa học viễn tưởng</a>
+            </nav>
+            <main class="main-content">
+    
+                <div id="story-name-input">
+                    <div class="form-group">
+                        <label for="story-name">Tên truyện:</label>
+                        <input type="text" id="story-name" placeholder="vd: Sự thật nổ dái">
+                    </div>
+                    <div class="form-group">
+                        <label for="author">Tác giả:</label>
+                        <input type="text" id="author" placeholder="vd: Lọ vương">
+                    </div>
+                    <button id="result">Xác nhận</button>
+                    
+                </div>
+                <h2>Khám phá những câu chuyện</h2>
+        
+                <p>Đọc, viết và cùng nhau viết</p>
+        
+                <button id="start-writing">Bắt đầu viết</button>
+                <div class="intro-card">
+                    <h2>Đừng chỉ dùng bàn phím như là một công cụ tìm kiếm</h2>
+                    <p>Hãy để nó làm một cây bút, có thể tạo nên tác phẩm của riêng bạn, hoặc chung tay
+                        viết nên một tác phẩm tuyệt vời.
+                    </p>
+                </div>
+                <label for="featured-stories" style="color: #000000; font-size: 24px; font-weight: bold; font-family: Times New Roman;">Truyện nổi bật</label>
+                <nav class="featured-stories">
+                    <div class="featured-stories-layout">
+                        <div class="story-card">
+                            <img src="images/s1.jpg" alt="Bìa truyện">
+                            <h3>Đây là tên truyện</h3>
+                            <p>Tác giả</p>
+                        </div>
+                        <div class="story-card">
+                            <img src="images/s1.jpg" alt="Bìa truyện">
+                            <h3>Đây là tên truyện</h3>
+                            <p>Tác giả</p>
+                        </div>
+                        <div class="story-card">
+                            <img src="images/s1.jpg" alt="Bìa truyện">
+                            <h3>Đây là tên truyện</h3>
+                            <p>Tác giả</p>
+                        </div>
+                            <div class="story-card">
+                            <img src="images/s1.jpg" alt="Bìa truyện">
+                            <h3>Đây là tên truyện</h3>
+                            <p>Tác giả</p>
+                        </div>
+                    </div>
+                </nav>
+                <div class="test-story">
+                    <h3>Hành trình của chiếc lá</h3>
+                    <p id="story-description">Một chiếc lá nhỏ bắt đầu cuộc hành trình của mình...</p>
+                    <button id="read-more">Đọc thêm</button>
+                </div>
+            </main>
+        
         </div>
-    </nav>
-    <div class="test-story">
-        <h3>Hành trình của chiếc lá</h3>
-        <p id="story-description">Một chiếc lá nhỏ bắt đầu cuộc hành trình của mình...</p>
-        <button id="read-more">Đọc thêm</button>
     </div>
     <script src="script.js"></script>
 </body>
